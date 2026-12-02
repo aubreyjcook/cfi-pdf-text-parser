@@ -1,2 +1,2 @@
-export { convertPdfTextToMarkdown } from "./convert.js";
-export type { ConvertOptions } from "./types.js";
+export { convertPdfText, convertPdfTextToMarkdown } from "./convert.js";
+export type { ConvertOptions, OutputFormat } from "./types.js";

@@ -60,8 +60,12 @@ export interface StructureBlock {
   y: number;
 }
 
+export type OutputFormat = "html" | "md";
+
 export interface ConvertOptions {
   pdfPath: string;
   textPath?: string;
   outPath?: string;
+  /** Defaults to HTML. `"md"` keeps the Markdown rendering. */
+  format?: OutputFormat;
 }
