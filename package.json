@@ -1,0 +1,36 @@
+{
+  "name": "cfi-pdf-text-parser",
+  "version": "1.0.0",
+  "description": "Convert PDF layout context + raw text into Markdown",
+  "main": "./dist/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "tsx src/cli.ts",
+    "convert": "tsx src/cli.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aubreyjcook/cfi-pdf-text-parser.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/aubreyjcook/cfi-pdf-text-parser/issues"
+  },
+  "homepage": "https://github.com/aubreyjcook/cfi-pdf-text-parser#readme",
+  "bin": {
+    "cfi-md": "./dist/cli.js"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^6.5.438"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
